@@ -1,0 +1,49 @@
+name: pinga_video
+version: 1.0.0+1
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+environment:
+  sdk: 3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  get: 4.7.2 #百宝箱,主要使用他的无context路由跳转和状态管理
+  cupertino_icons: 1.0.8
+  permission_handler: 12.0.1 #权限
+  device_info_plus: 12.2.0 #设备信息
+  flutter_screenutil: 5.9.3 #屏幕适配
+  flutter_smart_dialog: 4.9.8+9 #toast+dialog
+  pull_to_refresh_flutter3: 2.0.2 #下拉刷新
+  logger: 2.3.0
+  cached_network_image: 3.4.1 #网络缓存图片
+  flutter_image_compress: 2.3.0 #图片压缩
+  app_settings: 5.1.1 #系统设置
+  image_gallery_saver_plus: 4.0.1 #图片保存
+  photo_view: 0.15.0 #图片查看
+  camera: 0.11.3  #相机
+  extended_image: 10.0.1 #图片裁剪
+  image_editor: 1.6.0 #图片处理
+  photo_manager: 3.7.1
+  image: 4.5.4 #图片处理
+  native_device_orientation: 2.0.4 #设备方向
+  agora_rtc_engine: 6.5.3
+  agora_rtm: 2.2.5
+#  audioplayers: 6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/common/
+    - assets/images/video/
+    - assets/Sound_Horizon.mp3
